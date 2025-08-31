@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rotating Image Gallery</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <center><h1 class="head">Rotating Photo Gallery</h1></center>
+    <div class="image-container">
+      <span style="--i: 1">
+        <img src="download (1).jpeg " height="150px" width="300px" />
+      </span>
+      <span style="--i: 2">
+        <img src="download (2).jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 3">
+        <img src="download (3).jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 4">
+        <img src="images (1).jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 5">
+        <img src="images (2).jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 6">
+        <img src="images (3).jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 7">
+        <img src="images.jpeg" height="150px" width="300px" />
+      </span>
+      <span style="--i: 8">
+        <img src="download (3).jpeg" height="150px" width="300px" />
+      </span>
+    </div>
+    <div class="btn-container">
+      <button class="btn" id="prev">Prev</button>
+      <button class="btn" id="next">Next</button>
+    </div>
+
+    <div class="box">
+      <h3>Themes</h3>
+      <button class="box1" onclick="changelight()">Light</button>
+      <button class="box1" onclick="changedark()">Dark</button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
